@@ -2,7 +2,7 @@
 
 ## Descrição
 
-DevLand é uma aplicação web simples que permite calcular o preço dos ingressos para um parque de diversões com base na idade do visitante e se ele possui uma carteirinha de estudante. A aplicação foi desenvolvida utilizando HTML, CSS e JavaScript, e tem como objetivo facilitar a compra de ingressos, oferecendo uma interface amigável e intuitiva.
+DevLand é uma aplicação web simples que permite calcular o preço dos ingressos para um parque de diversões com base na idade do visitante e se ele possui uma carteirinha de estudante. A aplicação foi desenvolvida utilizando HTML, Tailwind CSS e JavaScript, e tem como objetivo facilitar a compra de ingressos, oferecendo uma interface amigável e intuitiva.
 
 ## Funcionalidades
 
